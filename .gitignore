@@ -1,0 +1,12 @@
+# Gerado por "node construir.mjs"
+site/
+# Arquivos de trabalho do grupo, que não vão para o repositório público
+paleta de cores.pdf
+site de exemplo.txt
+.claude/
+node_modules/
+# Nunca publique entrevistas, transcrições ou termos de consentimento
+entrevistas/
+*.docx
+*.mp4
+*.m4a
