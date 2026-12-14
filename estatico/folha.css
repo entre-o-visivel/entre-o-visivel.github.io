@@ -1,0 +1,33 @@
+/* Folhas A4 em preto e branco, para imprimir e copiar. */
+@font-face{font-family:Poppins;font-weight:700;src:url(fontes/poppins-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Atkinson;font-weight:400;src:url(fontes/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Atkinson;font-weight:700;src:url(fontes/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
+@page{size:A4;margin:14mm 15mm}
+*{box-sizing:border-box}
+body{margin:0;background:#E3EEFB;color:#000;font:12pt/1.4 Atkinson,Verdana,sans-serif}
+.so-tela{max-width:210mm;margin:0 auto;padding:1rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+.so-tela a{color:#0F3B7D}
+.so-tela button{font:700 1rem Atkinson,sans-serif;background:#0F3B7D;color:#fff;border:0;border-radius:999px;padding:.8rem 1.4rem;cursor:pointer}
+:focus-visible{outline:3px solid #C25A00;outline-offset:3px}
+.folha{background:#fff;max-width:210mm;margin:0 auto 2rem;padding:14mm 15mm}
+h1{font:700 21pt/1.2 Poppins,sans-serif;margin:0}
+h2{font:700 13pt/1.3 Poppins,sans-serif;margin:13pt 0 0;border-bottom:1.5pt solid #000;padding-bottom:2pt}
+.pergunta h2{font:700 12pt/1.3 Atkinson,sans-serif;margin:0;border:0;padding:0}ol,p{overflow-wrap:anywhere}
+h3{font:700 12pt/1.3 Atkinson,sans-serif;margin:0}
+p{margin:5pt 0 0}.sub{font-size:12.5pt}
+ul,ol{margin:5pt 0 0;padding-left:17pt}li{margin-top:3.5pt}
+.grande{font-size:14.5pt}.grande li{margin-top:8pt}
+.quadros{list-style:none;padding:0;columns:2;column-gap:10mm}
+.quadros li{break-inside:avoid;padding-left:18pt;position:relative;margin-top:6pt}
+.quadros li::before{content:"";position:absolute;left:0;top:2pt;width:10pt;height:10pt;border:1.4pt solid #000}
+table{border-collapse:collapse;width:100%;margin-top:8pt}
+td,th{border:1pt solid #000;padding:2pt 7pt;text-align:left;vertical-align:top}
+th{background:#eee}td:last-child{font-weight:700;width:38%}
+.linha{display:inline-block;border-bottom:1pt solid #000;width:65%;min-width:8rem;height:1.2em;vertical-align:bottom}
+.linha.curta{width:28%;min-width:5rem}.linha.mini{width:17%;min-width:4rem}
+.pergunta{break-inside:avoid;margin-top:12pt}
+.marcas{font-size:11pt}
+.risco{height:7.4mm;border-bottom:.8pt solid #777}
+footer{margin-top:14pt;padding-top:5pt;border-top:1pt solid #000;font-size:9pt}
+@media (max-width:40rem){.folha{padding:1.2rem}.quadros{columns:1}.linha{width:100%}}
+@media print{body{background:#fff}.so-tela{display:none}.folha{margin:0;padding:0;max-width:none}}
