@@ -2,7 +2,7 @@
 
 Site gratuito com direitos, passo a passo e ferramentas para pessoas autistas da Paraíba, de qualquer nível de suporte, e para quem convive com elas.
 
-**Endereço:** https://kevin-rayan3.github.io/entre-o-visivel/
+**Endereço:** https://entre-o-visivel.github.io/
 
 Projeto de estudantes de Direito da UFPB, na disciplina Direito dos Grupos Socialmente Vulneráveis. Nasceu de cinco entrevistas feitas em dezembro de 2026.
 
