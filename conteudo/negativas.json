@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "carteira",
+  "nome": "FUNAD: carteira CIPTEA",
+  "icone": "id-card",
+  "guia": "carteira.html",
+  "itens": [
+   {
+    "id": "laudo-sus",
+    "nome": "Exigiram laudo feito por médico do SUS",
+    "leis": [
+     "ciptea",
+     "laudo-pb"
+    ],
+    "entenda": "O sistema de pedido da FUNAD informa que, para a CIPTEA, o laudo pode ser do SUS ou da rede particular. A exigência de laudo do SUS aparece para outra carteira, o Passe Livre. A lei federal também não exige médico do SUS.",
+    "passos": [
+     "Confira se você pediu a CIPTEA, e não só o Passe Livre.",
+     "Tire uma foto ou print da resposta que recusou o laudo.",
+     "Envie o pedido abaixo para a FUNAD, junto com o laudo."
+    ],
+    "campos": [
+     [
+      "data",
+      "Data da recusa",
+      "12/12/2026"
+     ],
+     [
+      "protocolo",
+      "Número do protocolo, se tiver",
+      ""
+     ]
+    ],
+    "para": "Setor de carteiras da FUNAD",
+    "assunto": "Aceitação de laudo da rede particular para a CIPTEA",
+    "corpo": "O pedido da Carteira de Identificação da Pessoa com Transtorno do Espectro Autista (CIPTEA) foi recusado em {data}, porque o laudo não é de médico do SUS. Protocolo: {protocolo}.\n\nEssa exigência não está na lei:\n\n1. A Lei 12.764/2012, art. 3º-A, pede relatório médico com indicação do código da CID. Não exige que o médico seja do SUS.\n2. A Lei estadual 13.853/2025, art. 2º, diz que o laudo pode ser de médico especialista da rede pública ou privada. O art. 1º diz que ele vale para todos os serviços públicos.\n3. O próprio sistema de pedido da FUNAD informa, para a CIPTEA, laudo do SUS ou da rede particular.\n\nPeço que o laudo apresentado seja aceito e que o pedido siga para a emissão da carteira. Se a resposta for não, peço que venha por escrito, com o motivo e a lei usada.",
+    "contatos": [
+     "funad",
+     "dpe-neped",
+     "mppb-pcd"
+    ]
+   },
+   {
+    "id": "documento",
+    "nome": "Recusaram a foto ou um documento",
+    "leis": [
+     "ciptea",
+     "decisao-escrita"
+    ],
+    "entenda": "Quando o pedido fica “Pendente”, falta corrigir algo. Você tem 90 dias para corrigir. Depois disso, é preciso fazer um pedido novo.",
+    "passos": [
+     "Entre em Acompanhar solicitação com o CPF e a data de nascimento e leia o motivo.",
+     "Confira: foto 3x4 recente com fundo branco, em JPG ou PNG. Outros arquivos em JPG, PNG ou PDF. Cada um com até 3 MB.",
+     "Envie de novo em Corrigir documentos. Se o motivo não estiver claro, mande o pedido abaixo."
+    ],
+    "campos": [
+     [
+      "data",
+      "Data da recusa",
+      "12/12/2026"
+     ],
+     [
+      "protocolo",
+      "Número do protocolo",
+      ""
+     ],
+     [
+      "documento",
+      "O que foi recusado",
+      "a foto 3x4"
+     ]
+    ],
+    "para": "Setor de carteiras da FUNAD",
+    "assunto": "Explicação sobre documento recusado",
+    "corpo": "Em {data}, o sistema recusou {documento} no pedido da CIPTEA. Protocolo: {protocolo}.\n\nNão ficou claro o que precisa ser corrigido. Peço que a FUNAD diga, por escrito e em linguagem simples:\n\n1. Qual é o problema com o documento.\n2. O que exatamente devo enviar no lugar.\n3. Se existe atendimento presencial para ajudar com o envio.",
+    "contatos": [
+     "funad",
+     "casa-cidadania"
+    ]
+   },
+   {
+    "id": "demora",
+    "nome": "Está demorando demais",
+    "leis": [
+     "ciptea-pb",
+     "ciptea"
+    ],
+    "entenda": "O governo informa prazo de até 90 dias. A lei estadual 11.210/2018, que criou uma carteira de identificação do autista, fala em 15 dias.",
+    "passos": [
+     "Consulte a situação com o CPF e a data de nascimento.",
+     "Veja se o pedido não está “Pendente”, esperando um documento seu.",
+     "Se não estiver, envie a cobrança abaixo."
+    ],
+    "campos": [
+     [
+      "data",
+      "Data em que você fez o pedido",
+      "10/09/2026"
+     ],
+     [
+      "protocolo",
+      "Número do protocolo",
+      ""
+     ]
+    ],
+    "para": "Setor de carteiras da FUNAD",
+    "assunto": "Demora na emissão da CIPTEA",
+    "corpo": "O pedido da CIPTEA foi feito em {data}. Protocolo: {protocolo}. Até hoje a carteira não foi entregue.\n\nA Lei estadual 11.210/2018, art. 3º, prevê prazo máximo de 15 dias para a carteira de identificação da pessoa autista.\n\nPeço que informem, por escrito:\n\n1. Em que etapa está o pedido.\n2. A data em que a carteira estará pronta.",
+    "contatos": [
+     "funad",
+     "mppb-ouvidoria",
+     "dpe-neped"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "inss",
+  "nome": "INSS: benefício BPC",
+  "icone": "hand-coins",
+  "guia": "bpc.html",
+  "itens": [
+   {
+    "id": "negado",
+    "nome": "O pedido foi negado",
+    "leis": [
+     "bpc-recurso",
+     "bpc-avaliacao",
+     "bpc-renda"
+    ],
+    "entenda": "Você pode recorrer em até 30 dias, sem pagar. Quem julga o recurso não é o INSS. É o Conselho de Recursos da Previdência Social.",
+    "passos": [
+     "Veja o motivo da negativa no Meu INSS ou pelo telefone 135. Anote.",
+     "Separe o que responde a esse motivo: laudos, recibos, relatório do dia a dia, carta da escola.",
+     "Faça o recurso no Meu INSS (Novo pedido, depois Recurso) ou pelo 135. Use o texto abaixo. Se puder, procure antes a Defensoria Pública da União."
+    ],
+    "campos": [
+     [
+      "data",
+      "Dia em que você soube da negativa",
+      "12/12/2026"
+     ],
+     [
+      "beneficio",
+      "Número do benefício ou do pedido",
+      ""
+     ],
+     [
+      "motivo",
+      "Motivo que o INSS deu",
+      "não atende ao critério de deficiência"
+     ],
+     [
+      "exemplos",
+      "O que a avaliação não viu: exemplos reais do dia a dia",
+      "não sai de casa sem companhia e para de comer quando a rotina muda"
+     ]
+    ],
+    "para": "Junta de Recursos do Conselho de Recursos da Previdência Social",
+    "assunto": "Recurso contra a negativa do BPC",
+    "corpo": "Recorro da decisão que negou o Benefício de Prestação Continuada (BPC), número {beneficio}. Soube da decisão em {data}.\n\nO motivo informado foi: {motivo}.\n\nNão concordo, porque:\n\n1. A pessoa autista é pessoa com deficiência para todos os efeitos legais, sem distinção de nível de suporte (Lei 12.764/2012, art. 1º, § 2º).\n2. A avaliação da deficiência deve ser médica e social e considerar as barreiras da vida diária (Lei 8.742/1993, art. 20, §§ 2º e 6º). A Turma Nacional de Uniformização decidiu, no Tema 376, que não bastam o diagnóstico isolado nem a perícia só médica.\n3. O benefício não exige incapacidade total para o trabalho. Exige impedimento de longo prazo que, junto com barreiras, dificulta a participação na sociedade.\n\nO que a avaliação não viu: {exemplos}.\n\nPeço que a decisão seja mudada e o benefício seja concedido desde a data do pedido. Peço também nova avaliação médica e social, se for necessário.\n\nSeguem em anexo os documentos que comprovam a situação.",
+    "contatos": [
+     "inss",
+     "dpu"
+    ]
+   },
+   {
+    "id": "corte",
+    "nome": "Cortaram ou avisaram que vão cortar",
+    "leis": [
+     "bpc-recurso",
+     "bpc-revisao"
+    ],
+    "entenda": "O INSS precisa avisar antes e dar 30 dias para a defesa. Melhorar com a terapia não é motivo para corte.",
+    "passos": [
+     "Ligue para o 135 hoje. Pergunte o motivo e se o benefício está bloqueado, suspenso ou cortado. Anote o protocolo.",
+     "Se o motivo for Cadastro Único desatualizado, vá ao CRAS e atualize.",
+     "Apresente a defesa no Meu INSS dentro do prazo. Procure a Defensoria Pública da União."
+    ],
+    "campos": [
+     [
+      "data",
+      "Dia em que você recebeu o aviso ou percebeu o corte",
+      "12/12/2026"
+     ],
+     [
+      "beneficio",
+      "Número do benefício",
+      ""
+     ],
+     [
+      "motivo",
+      "Motivo que o INSS deu",
+      "não informado"
+     ],
+     [
+      "situacao",
+      "Como está a família hoje",
+      "a única renda da casa é este benefício"
+     ]
+    ],
+    "para": "Instituto Nacional do Seguro Social (INSS)",
+    "assunto": "Defesa contra a suspensão do BPC",
+    "corpo": "Apresento defesa sobre o Benefício de Prestação Continuada (BPC) número {beneficio}. Soube do problema em {data}. Motivo informado: {motivo}.\n\nPeço que o INSS considere que:\n\n1. Antes de suspender o benefício, o INSS deve avisar e dar prazo de 30 dias para defesa (Decreto 6.214/2007, arts. 47-B a 47-E).\n2. O desenvolvimento de capacidades e a reabilitação não são motivo para suspender ou cortar o benefício (Lei 8.742/1993, art. 21, § 3º).\n\nSituação da família: {situacao}.\n\nPeço a manutenção do benefício e o pagamento dos meses que não foram pagos. Se a decisão for outra, peço resposta por escrito, com os motivos.",
+    "contatos": [
+     "inss",
+     "cras",
+     "dpu"
+    ]
+   },
+   {
+    "id": "remarcada",
+    "nome": "Remarcaram ou faltou ouvir quem convive",
+    "leis": [
+     "bpc-avaliacao",
+     "capacidade"
+    ],
+    "entenda": "Muitas pessoas autistas respondem que “está tudo bem” mesmo quando não está. Por isso vale entregar um relato escrito e pedir que a pessoa de apoio também seja ouvida.",
+    "passos": [
+     "Anote o dia, a hora e o nome de quem atendeu.",
+     "Preencha a ferramenta Preparar avaliação e imprima.",
+     "Entregue o relato e o pedido abaixo no dia da avaliação, ou anexe no Meu INSS."
+    ],
+    "campos": [
+     [
+      "data",
+      "Data da avaliação",
+      "12/12/2026"
+     ],
+     [
+      "beneficio",
+      "Número do pedido",
+      ""
+     ],
+     [
+      "apoio",
+      "Nome de quem convive e pode explicar o dia a dia",
+      ""
+     ]
+    ],
+    "para": "Instituto Nacional do Seguro Social (INSS)",
+    "assunto": "Escuta da pessoa de apoio na avaliação do BPC",
+    "corpo": "Escrevo sobre a avaliação do pedido número {beneficio}, com data de {data}.\n\nPessoas autistas podem ter dificuldade para falar das próprias dificuldades em perguntas gerais, em lugar novo e com pouco tempo. Por isso, peço:\n\n1. Que {apoio} possa acompanhar a avaliação e também dar informações, sem substituir a fala da pessoa avaliada.\n2. Que as perguntas sejam curtas, diretas, uma de cada vez e com exemplos.\n3. Que o relato escrito do dia a dia, em anexo, seja juntado ao processo.\n4. Que qualquer mudança de data seja avisada antes, por escrito.\n\nA avaliação deve ser médica e social (Lei 8.742/1993, art. 20, §§ 2º e 6º). A comunicação acessível é direito da pessoa com deficiência (Lei 13.146/2015, arts. 3º e 9º).",
+    "contatos": [
+     "inss",
+     "dpu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "escola",
+  "nome": "Escola ou faculdade",
+  "icone": "school",
+  "guia": "escola.html",
+  "itens": [
+   {
+    "id": "matricula",
+    "nome": "Recusaram a matrícula ou cobraram a mais",
+    "leis": [
+     "matricula",
+     "educacao",
+     "sobretaxa-pb"
+    ],
+    "entenda": "Recusar matrícula ou cobrar valor extra por causa da deficiência é crime e também gera multa. Vale para escola pública e particular.",
+    "passos": [
+     "Peça a recusa ou a cobrança por escrito. Se não derem, anote nome, dia e hora.",
+     "Entregue o pedido abaixo e guarde uma cópia com a data do recebimento.",
+     "Sem resposta, denuncie ao Ministério Público. Se a escola for particular, procure também o Procon."
+    ],
+    "campos": [
+     [
+      "escola",
+      "Nome da escola",
+      ""
+     ],
+     [
+      "data",
+      "Data da recusa ou cobrança",
+      "12/12/2026"
+     ],
+     [
+      "fato",
+      "O que a escola disse ou cobrou",
+      "não há vaga para estudante autista"
+     ]
+    ],
+    "para": "Direção da escola {escola}",
+    "assunto": "Matrícula de estudante autista",
+    "corpo": "Em {data}, a escola informou: {fato}.\n\nA lei não permite essa conduta:\n\n1. Recusar matrícula de estudante autista gera multa de 3 a 20 salários mínimos para o gestor (Lei 12.764/2012, art. 7º).\n2. Recusar matrícula ou cobrar valor adicional por causa da deficiência é crime (Lei 7.853/1989, art. 8º, I).\n3. A escola particular não pode cobrar valor adicional pelos apoios (Lei 13.146/2015, art. 28, § 1º, e Lei estadual 10.555/2015).\n\nPeço a confirmação da matrícula, sem valor extra, em até 5 dias úteis. Se a resposta for não, peço que venha por escrito, com o motivo e a assinatura da direção.",
+    "contatos": [
+     "mppb-educ-municipal",
+     "mppb-educ-estadual",
+     "procon",
+     "disque100"
+    ],
+    "porOutraPessoa": true
+   },
+   {
+    "id": "sem-laudo",
+    "nome": "Disseram que sem laudo não tem apoio",
+    "leis": [
+     "apoio-sem-laudo",
+     "apoio-escolar"
+    ],
+    "entenda": "Desde 2025, um decreto federal diz que o atendimento educacional especializado não pode depender de laudo. O profissional de apoio também não. A escola deve fazer um estudo de caso.",
+    "passos": [
+     "Escreva o que acontece na sala de aula e o que ajudaria.",
+     "Entregue o pedido abaixo na secretaria e guarde a cópia com data.",
+     "Peça para participar do estudo de caso e receber uma cópia do plano."
+    ],
+    "campos": [
+     [
+      "escola",
+      "Nome da escola",
+      ""
+     ],
+     [
+      "estudante",
+      "Nome e turma de quem estuda",
+      ""
+     ],
+     [
+      "dificuldade",
+      "O que acontece hoje na escola",
+      "fica sem fazer as atividades e se isola no recreio"
+     ]
+    ],
+    "para": "Direção da escola {escola}",
+    "assunto": "Estudo de caso e apoio educacional, sem exigência de laudo",
+    "corpo": "Peço apoio educacional para {estudante}.\n\nO que acontece hoje: {dificuldade}.\n\nO Decreto 12.686/2025, com a redação do Decreto 12.773/2025, diz que:\n\n1. A oferta do atendimento educacional especializado não pode depender de laudo (art. 11, § 7º).\n2. A necessidade de profissional de apoio escolar é avaliada por estudo de caso, sem depender de laudo (art. 14, § 2º).\n3. A escola deve fazer o plano de atendimento e o plano educacional individualizado (art. 12).\n\nPeço, em até 10 dias:\n\n1. O início do estudo de caso, com a participação da família.\n2. Uma reunião para combinar os apoios enquanto o estudo não termina.\n3. Cópia do plano quando ficar pronto.",
+    "contatos": [
+     "mppb-educ-municipal",
+     "mppb-educ-estadual",
+     "dpe-neped"
+    ],
+    "porOutraPessoa": true
+   },
+   {
+    "id": "profissional",
+    "nome": "O profissional de apoio não veio ou é dividido",
+    "leis": [
+     "apoio-escolar",
+     "apoio-sem-laudo"
+    ],
+    "entenda": "O tipo e o tempo de apoio dependem da necessidade de cada estudante, registrada no estudo de caso. Se o apoio dividido não atende, a escola precisa rever.",
+    "passos": [
+     "Anote por alguns dias o que ficou sem apoio: comida, banheiro, atividade, crise, recreio.",
+     "Entregue o pedido abaixo com essas anotações.",
+     "Sem solução, procure a promotoria da educação ou a Defensoria."
+    ],
+    "campos": [
+     [
+      "escola",
+      "Nome da escola",
+      ""
+     ],
+     [
+      "estudante",
+      "Nome e turma de quem estuda",
+      ""
+     ],
+     [
+      "situacao",
+      "Como está o apoio hoje",
+      "uma profissional para quatro estudantes"
+     ],
+     [
+      "falta",
+      "O que fica sem apoio",
+      "banheiro, alimentação e atividades"
+     ]
+    ],
+    "para": "Direção da escola {escola} e Secretaria de Educação",
+    "assunto": "Profissional de apoio escolar",
+    "corpo": "Peço profissional de apoio escolar para {estudante}, de acordo com a sua necessidade.\n\nSituação hoje: {situacao}.\nO que fica sem apoio: {falta}.\n\nA lei garante profissional de apoio escolar para alimentação, higiene, locomoção e atividades escolares em que for necessário (Lei 13.146/2015, arts. 3º, XIII, e 28, XVII) e acompanhante especializado em caso de comprovada necessidade (Lei 12.764/2012, art. 3º, § 1º).\n\nPeço, em até 10 dias:\n\n1. A revisão do estudo de caso, com a participação da família.\n2. O apoio no tempo e na forma que a necessidade exige.\n3. O nome da pessoa responsável pelo apoio e de quem cobre as faltas.",
+    "contatos": [
+     "mppb-educ-municipal",
+     "mppb-educ-estadual",
+     "dpe-neped"
+    ],
+    "porOutraPessoa": true
+   },
+   {
+    "id": "adaptacao",
+    "nome": "Não adaptaram prova, aula ou ambiente",
+    "leis": [
+     "provas",
+     "educacao",
+     "comida-propria"
+    ],
+    "entenda": "Você pode dizer o que funciona: prova escrita em vez de oral, mais tempo, sala com pouca gente, instrução por escrito, abafador de ruído.",
+    "passos": [
+     "Escolha até três adaptações. Comece pelas que mais ajudam.",
+     "Entregue o pedido abaixo à coordenação ou ao setor de inclusão.",
+     "Na UFPB, fale com o Comitê de Inclusão e Acessibilidade."
+    ],
+    "campos": [
+     [
+      "escola",
+      "Nome da escola ou faculdade",
+      ""
+     ],
+     [
+      "estudante",
+      "Nome, curso ou turma de quem estuda",
+      ""
+     ],
+     [
+      "adaptacao",
+      "Adaptações necessárias",
+      "prova escrita em vez de oral, mais tempo e sala com pouco barulho"
+     ],
+     [
+      "porque",
+      "Por que isso ajuda",
+      "escrever e ter mais tempo permite mostrar o que foi aprendido"
+     ]
+    ],
+    "para": "Coordenação de {escola}",
+    "assunto": "Adaptações para estudante autista",
+    "corpo": "Peço adaptações para {estudante}.\n\nO que é necessário: {adaptacao}.\nPor quê: {porque}.\n\nA lei garante:\n\n1. Adaptações razoáveis e condições de acesso, permanência e aprendizagem (Lei 13.146/2015, arts. 3º, VI, e 28).\n2. Em seleções e cursos superiores, provas em formato acessível, tempo maior e avaliação que considere a deficiência (Lei 13.146/2015, art. 30).\n\nPeço resposta por escrito em até 10 dias. Se algum item não for possível, peço que expliquem o motivo e proponham outra solução.",
+    "contatos": [
+     "cia-ufpb",
+     "mppb-educ-municipal",
+     "mppb-educ-estadual",
+     "dpe-neped"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "plano",
+  "nome": "Plano de saúde",
+  "icone": "file-text",
+  "guia": "saude.html",
+  "itens": [
+   {
+    "id": "terapia",
+    "nome": "Negaram terapia ou limitaram sessões",
+    "leis": [
+     "plano-sessoes",
+     "plano-escrito",
+     "terapia-integral-pb"
+    ],
+    "entenda": "Em março de 2026 o STJ decidiu que é abusivo limitar o número de sessões de psicologia, fonoaudiologia, fisioterapia e terapia ocupacional prescritas para paciente autista. Atenção às palavras da prescrição: ela deve descrever a terapia, a técnica, o número de horas e qual profissional de saúde aplica. A ANS informa que atendimento em casa ou na escola não é cobertura obrigatória.",
+    "passos": [
+     "Peça o motivo da negativa por escrito. O plano é obrigado a dar.",
+     "Envie o pedido abaixo para a ouvidoria do plano e anote o protocolo.",
+     "Sem solução, registre na ANS. O plano terá 5 dias úteis para responder. Depois, procure a Defensoria."
+    ],
+    "campos": [
+     [
+      "plano",
+      "Nome do plano",
+      ""
+     ],
+     [
+      "terapia",
+      "Terapia e quantidade prescrita",
+      "terapia ocupacional, 2 sessões por semana"
+     ],
+     [
+      "data",
+      "Data da negativa",
+      "12/12/2026"
+     ],
+     [
+      "protocolo",
+      "Número do protocolo",
+      ""
+     ]
+    ],
+    "para": "Ouvidoria do plano {plano}",
+    "assunto": "Reanálise de negativa de terapia para paciente autista",
+    "corpo": "Em {data}, o plano negou ou limitou: {terapia}. Protocolo: {protocolo}.\n\nPeço a reanálise, porque:\n\n1. O Superior Tribunal de Justiça decidiu, no Tema 1.295, que é abusivo limitar o número de sessões de psicologia, fonoaudiologia, fisioterapia e terapia ocupacional prescritas a paciente com TEA.\n2. A Resolução Normativa 539/2022 da ANS obriga a cobertura do método ou da técnica indicados pelo médico assistente para pacientes com transtorno do espectro autista.\n3. Na Paraíba, a Lei 12.350/2022 considera abusivo não cumprir a prescrição na íntegra.\n\nPeço a autorização conforme a prescrição em anexo e resposta por escrito em até 5 dias úteis, com o motivo claro, como manda a Resolução Normativa 623/2024 da ANS.",
+    "contatos": [
+     "ans",
+     "procon",
+     "dpe-neped"
+    ]
+   },
+   {
+    "id": "demora-plano",
+    "nome": "O plano demora ou não tem profissional",
+    "leis": [
+     "plano-escrito",
+     "plano-sessoes"
+    ],
+    "entenda": "O plano tem prazo para atender. “Em análise” não é resposta válida. A ANS pode cobrar a operadora.",
+    "passos": [
+     "Ligue para o plano e peça agendamento. Anote o protocolo e a data.",
+     "Envie o pedido abaixo se não marcarem.",
+     "Registre na ANS com o número do protocolo."
+    ],
+    "campos": [
+     [
+      "plano",
+      "Nome do plano",
+      ""
+     ],
+     [
+      "terapia",
+      "Atendimento necessário",
+      "fonoaudiologia"
+     ],
+     [
+      "data",
+      "Data do primeiro pedido",
+      "01/12/2026"
+     ],
+     [
+      "protocolo",
+      "Número do protocolo",
+      ""
+     ]
+    ],
+    "para": "Ouvidoria do plano {plano}",
+    "assunto": "Demora no atendimento de paciente autista",
+    "corpo": "O atendimento de {terapia} foi pedido em {data} e ainda não aconteceu. Protocolo: {protocolo}.\n\nA Resolução Normativa 566/2022 da ANS define prazos máximos para o atendimento. A Resolução Normativa 623/2024 não aceita respostas vagas, como “em análise”.\n\nPeço, em até 5 dias úteis, o nome e o endereço de um profissional disponível, com data marcada. Se não houver profissional na rede, peço que o plano indique como vai garantir o atendimento.",
+    "contatos": [
+     "ans",
+     "procon",
+     "dpe-neped"
+    ]
+   },
+   {
+    "id": "contrato",
+    "nome": "Recusaram o contrato ou cobraram mais",
+    "leis": [
+     "plano-recusa"
+    ],
+    "entenda": "O plano não pode impedir a entrada de pessoa autista nem cobrar valor diferente por causa da deficiência.",
+    "passos": [
+     "Guarde mensagens e propostas.",
+     "Envie o pedido abaixo.",
+     "Registre na ANS e no Procon."
+    ],
+    "campos": [
+     [
+      "plano",
+      "Nome do plano",
+      ""
+     ],
+     [
+      "data",
+      "Data da recusa",
+      "12/12/2026"
+     ],
+     [
+      "fato",
+      "O que aconteceu",
+      "a venda foi recusada depois que informei o diagnóstico"
+     ]
+    ],
+    "para": "Ouvidoria do plano {plano}",
+    "assunto": "Recusa de contratação por causa do autismo",
+    "corpo": "Em {data}, aconteceu o seguinte: {fato}.\n\nA lei proíbe impedir a participação em plano de saúde em razão da deficiência (Lei 12.764/2012, art. 5º, e Lei 9.656/1998, art. 14) e proíbe cobrar valores diferentes por esse motivo (Lei 13.146/2015, art. 23).\n\nPeço a contratação nas mesmas condições oferecidas às outras pessoas e resposta por escrito em até 5 dias úteis.",
+    "contatos": [
+     "ans",
+     "procon",
+     "mppb-pcd"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sus",
+  "nome": "Posto de saúde, hospital ou SUS",
+  "icone": "stethoscope",
+  "guia": "saude.html",
+  "itens": [
+   {
+    "id": "prioridade-sus",
+    "nome": "Não respeitaram a prioridade",
+    "leis": [
+     "prioridade",
+     "pulseira",
+     "vacina-casa"
+    ],
+    "entenda": "Em emergência, quem tem maior risco de vida passa na frente, porque vale a classificação de risco. Fora disso, a pessoa autista tem prioridade.",
+    "passos": [
+     "Diga na recepção: “Esta pessoa é autista e tem prioridade pela Lei 10.048.” Mostre a carteira ou o laudo.",
+     "Peça para falar com a coordenação da unidade.",
+     "Registre a reclamação com o texto abaixo."
+    ],
+    "campos": [
+     [
+      "unidade",
+      "Nome da unidade de saúde",
+      ""
+     ],
+     [
+      "data",
+      "Data e hora",
+      "12/12/2026, 9h"
+     ],
+     [
+      "fato",
+      "O que aconteceu",
+      "espera de duas horas em sala cheia e barulhenta"
+     ]
+    ],
+    "para": "Coordenação de {unidade}",
+    "assunto": "Prioridade de pessoa autista não respeitada",
+    "corpo": "Em {data}, nesta unidade, aconteceu o seguinte: {fato}.\n\nA pessoa autista tem atendimento prioritário (Lei 10.048/2000, art. 1º, e Lei 13.146/2015, art. 9º). Na rede pública de saúde da Paraíba, a pulseira da classificação de risco deve identificar a pessoa autista (Lei estadual 13.833/2025).\n\nPeço:\n\n1. Que a prioridade seja respeitada nos próximos atendimentos.\n2. Que a equipe receba orientação.\n3. Um lugar mais calmo para esperar, quando houver.\n4. Resposta por escrito.",
+    "contatos": [
+     "sus136",
+     "mppb-pcd",
+     "disque100"
+    ]
+   },
+   {
+    "id": "consulta",
+    "nome": "Não consigo consulta, terapia ou diagnóstico",
+    "leis": [
+     "saude-sus",
+     "laudo-pb"
+    ],
+    "entenda": "A porta de entrada é a Unidade Básica de Saúde (UBS). Ela registra o encaminhamento na regulação, que é a fila do SUS. Você tem direito de saber em que pé está o pedido.",
+    "passos": [
+     "Na UBS, peça o encaminhamento e o comprovante de entrada na fila.",
+     "Volte em um mês e pergunte a situação. Anote a resposta.",
+     "Sem data, entregue o pedido abaixo na Secretaria de Saúde."
+    ],
+    "campos": [
+     [
+      "atendimento",
+      "Atendimento necessário",
+      "avaliação para diagnóstico de autismo"
+     ],
+     [
+      "data",
+      "Data do encaminhamento",
+      "10/10/2026"
+     ],
+     [
+      "unidade",
+      "Unidade de saúde que encaminhou",
+      ""
+     ]
+    ],
+    "para": "Secretaria Municipal de Saúde",
+    "assunto": "Informação sobre fila e data de atendimento",
+    "corpo": "Em {data}, a unidade {unidade} fez o encaminhamento para: {atendimento}. Até hoje não há data marcada.\n\nA Lei 12.764/2012, art. 3º, III, garante o diagnóstico, o atendimento multiprofissional e as informações que ajudam no diagnóstico e no tratamento. Desde 2025, a lei também prevê o incentivo ao diagnóstico de pessoas adultas e idosas (art. 2º, IX).\n\nPeço, por escrito:\n\n1. A posição na fila e a previsão de data.\n2. Os serviços da rede que fazem esse atendimento.\n3. Atendimento em outro serviço, se não houver vaga no município.",
+    "contatos": [
+     "sus136",
+     "crmipd",
+     "dpe-neped",
+     "mppb-pcd"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trabalho",
+  "nome": "Trabalho",
+  "icone": "briefcase",
+  "guia": "trabalho.html",
+  "itens": [
+   {
+    "id": "adaptacao-trab",
+    "nome": "Negaram uma adaptação",
+    "leis": [
+     "adaptacao-trabalho",
+     "trabalho-igual",
+     "dado-saude"
+    ],
+    "entenda": "Você pode pedir um ajuste explicando a necessidade. Para exigir a adaptação com base na lei, a empresa pode pedir que você comprove a deficiência.",
+    "passos": [
+     "Escolha a adaptação que mais ajuda. Uma só já é um bom começo.",
+     "Envie o pedido abaixo ao RH por e-mail, para ficar registrado.",
+     "Sem resposta, procure o sindicato ou o Ministério Público do Trabalho."
+    ],
+    "campos": [
+     [
+      "empresa",
+      "Nome da empresa",
+      ""
+     ],
+     [
+      "adaptacao",
+      "O que você precisa",
+      "usar abafador de ruído e receber as tarefas por escrito"
+     ],
+     [
+      "porque",
+      "Como isso ajuda o seu trabalho",
+      "erro menos e me canso menos"
+     ]
+    ],
+    "para": "Recursos Humanos de {empresa}",
+    "assunto": "Pedido de adaptação razoável",
+    "corpo": "Peço a seguinte adaptação no trabalho: {adaptacao}.\n\nComo isso ajuda: {porque}.\n\nA pessoa com deficiência tem direito a ambiente de trabalho acessível e a adaptações razoáveis (Lei 13.146/2015, arts. 3º, VI, 34 e 37). A recusa de adaptação razoável é uma forma de discriminação (art. 4º, § 1º).\n\nPeço resposta por escrito em até 10 dias. Também peço que a informação sobre a minha saúde fique apenas com quem precisa dela para atender este pedido, como manda a Lei Geral de Proteção de Dados (Lei 13.709/2018).",
+    "contatos": [
+     "mpt",
+     "alo158"
+    ]
+   },
+   {
+    "id": "festa",
+    "nome": "Querem me obrigar a ir a festas e eventos",
+    "semApresentacao": true,
+    "leis": [
+     "adaptacao-trabalho"
+    ],
+    "entenda": "Barulho, luz e conversa social podem causar sobrecarga. Não ir a uma confraternização não mede a qualidade do seu trabalho. Este texto não fala do diagnóstico. Se quiser contar, é só acrescentar.",
+    "passos": [
+     "Responda cedo e com uma frase curta.",
+     "Se quiser, ofereça outra forma de participar, como mandar uma mensagem.",
+     "Se houver punição, guarde a prova e procure ajuda."
+    ],
+    "campos": [
+     [
+      "empresa",
+      "Para quem você vai escrever",
+      "equipe de Recursos Humanos"
+     ],
+     [
+      "evento",
+      "Qual é o evento",
+      "confraternização de fim de ano"
+     ]
+    ],
+    "para": "{empresa}",
+    "assunto": "Ausência em evento social",
+    "corpo": "Agradeço o convite para: {evento}.\n\nNão vou participar. Ambientes com muita gente, som alto e luz forte me causam mal-estar e cansaço que duram dias.\n\nPeço que a ausência em eventos sociais não seja usada para avaliar o meu trabalho. Continuo à disposição para tudo que faz parte da minha função.",
+    "contatos": [
+     "mpt",
+     "alo158"
+    ]
+   },
+   {
+    "id": "promocao",
+    "nome": "Perdi vaga, promoção ou sofri assédio",
+    "leis": [
+     "trabalho-igual",
+     "discriminacao-crime",
+     "cotas"
+    ],
+    "entenda": "Negar emprego, trabalho ou promoção por causa da deficiência é crime (Lei 7.853/1989, art. 8º).",
+    "passos": [
+     "Guarde mensagens, e-mails e nomes de testemunhas.",
+     "Peça por escrito os critérios da decisão.",
+     "Denuncie ao Ministério Público do Trabalho."
+    ],
+    "campos": [
+     [
+      "empresa",
+      "Nome da empresa",
+      ""
+     ],
+     [
+      "data",
+      "Quando aconteceu",
+      "12/12/2026"
+     ],
+     [
+      "fato",
+      "O que aconteceu",
+      "disseram que a promoção não saiu porque não socializo"
+     ]
+    ],
+    "para": "Recursos Humanos de {empresa}",
+    "assunto": "Pedido de explicação sobre decisão",
+    "corpo": "Em {data}, aconteceu o seguinte: {fato}.\n\nPeço que a empresa informe, por escrito e em até 10 dias, os critérios objetivos usados nessa decisão e a minha avaliação em cada um deles.\n\nA lei proíbe discriminar a pessoa com deficiência na seleção, na contratação, na permanência, na ascensão profissional e na remuneração (Constituição Federal, art. 7º, XXXI, e Lei 13.146/2015, art. 34, § 3º).",
+    "contatos": [
+     "mpt",
+     "alo158",
+     "disque100"
+    ]
+   },
+   {
+    "id": "horario",
+    "nome": "Negaram horário especial de servidor",
+    "semApresentacao": true,
+    "leis": [
+     "horario-servidor"
+    ],
+    "entenda": "Vale para servidor público com deficiência ou com filho, cônjuge ou dependente com deficiência. Quem avalia é a junta médica oficial.",
+    "passos": [
+     "Junte o laudo e o relatório que explica por que o horário menor é necessário.",
+     "Protocole o pedido no setor de pessoal e guarde o comprovante.",
+     "Se negarem, peça o motivo por escrito e procure o sindicato ou a Defensoria."
+    ],
+    "campos": [
+     [
+      "orgao",
+      "Órgão onde você trabalha",
+      ""
+     ],
+     [
+      "cargo",
+      "Seu cargo e matrícula",
+      ""
+     ],
+     [
+      "motivo",
+      "Para quem é e por quê",
+      "preciso acompanhar as terapias do meu filho autista"
+     ]
+    ],
+    "para": "Setor de pessoal de {orgao}",
+    "assunto": "Horário especial, sem compensação",
+    "corpo": "Ocupo o cargo: {cargo}. Peço horário especial de trabalho.\n\nMotivo: {motivo}.\n\nFundamento:\n\n1. Lei 8.112/1990, art. 98, §§ 2º e 3º, que garante horário especial, sem compensação, ao servidor com deficiência e a quem tem cônjuge, filho ou dependente com deficiência.\n2. Supremo Tribunal Federal, Tema 1.097, que aplica essa regra aos servidores estaduais e municipais.\n3. Lei estadual 12.248/2022, art. 6º, para servidores do Estado da Paraíba.\n\nPeço o encaminhamento à junta médica oficial e resposta por escrito.",
+    "contatos": [
+     "dpe-neped",
+     "mppb-pcd"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lugares",
+  "nome": "Loja, hotel, banco, restaurante ou condomínio",
+  "icone": "store",
+  "guia": "lugares.html",
+  "itens": [
+   {
+    "id": "duvidaram",
+    "nome": "Duvidaram de mim ou negaram a prioridade",
+    "leis": [
+     "prioridade",
+     "tea-e-deficiencia",
+     "discriminacao-pb"
+    ],
+    "entenda": "Ninguém precisa “parecer autista”. A carteira CIPTEA serve para comprovar. Quem atende não precisa conhecer a sua história.",
+    "passos": [
+     "Diga com calma: “Tenho direito a atendimento prioritário. Este é o meu documento.”",
+     "Se continuarem negando, peça o nome da pessoa e fale com a gerência.",
+     "Saia se for demais para você. A reclamação pode ser feita depois, por escrito."
+    ],
+    "campos": [
+     [
+      "lugar",
+      "Nome do lugar",
+      ""
+     ],
+     [
+      "data",
+      "Data e hora",
+      "12/12/2026, 15h"
+     ],
+     [
+      "fato",
+      "O que aconteceu",
+      "a pessoa do atendimento viu a carteira e disse que eu não parecia autista"
+     ]
+    ],
+    "para": "Gerência de {lugar}",
+    "assunto": "Atendimento prioritário negado a pessoa autista",
+    "corpo": "Em {data}, neste estabelecimento, aconteceu o seguinte: {fato}.\n\nA pessoa autista é pessoa com deficiência, sem distinção de nível de suporte (Lei 12.764/2012, art. 1º, § 2º), e tem atendimento prioritário (Lei 10.048/2000). Na Paraíba, a discriminação contra pessoa autista pode gerar multa, inclusive por comentários pejorativos (Lei estadual 14.017/2025).\n\nPeço:\n\n1. Uma resposta por escrito.\n2. Orientação à equipe sobre atendimento a pessoas autistas.\n3. Informação sobre o que foi feito para que isso não se repita.",
+    "contatos": [
+     "procon",
+     "mppb-pcd",
+     "disque100"
+    ]
+   },
+   {
+    "id": "entrada",
+    "nome": "Não deixaram entrar com comida ou objeto",
+    "leis": [
+     "comida-propria"
+    ],
+    "entenda": "Na Paraíba, a lei garante a entrada com comida e objetos de uso pessoal. Impedir é discriminação por recusa de adaptação razoável.",
+    "passos": [
+     "Mostre a carteira ou o laudo e cite a Lei estadual 13.637/2025.",
+     "Peça para falar com a gerência.",
+     "Se não resolver, registre no Procon."
+    ],
+    "campos": [
+     [
+      "lugar",
+      "Nome do lugar",
+      ""
+     ],
+     [
+      "data",
+      "Data e hora",
+      "12/12/2026, 15h"
+     ],
+     [
+      "fato",
+      "O que aconteceu",
+      "não deixaram entrar com a comida trazida de casa"
+     ]
+    ],
+    "para": "Gerência de {lugar}",
+    "assunto": "Entrada de pessoa autista com alimento e objeto pessoal",
+    "corpo": "Em {data}, aconteceu o seguinte: {fato}.\n\nA Lei estadual 13.637/2025 garante à pessoa autista entrar e permanecer em estabelecimentos públicos e privados com alimentos para consumo próprio e objetos de uso pessoal. O art. 2º diz que impedir é discriminação por recusa de adaptação razoável.\n\nPeço resposta por escrito e orientação à equipe.",
+    "contatos": [
+     "procon",
+     "mppb-pcd"
+    ]
+   },
+   {
+    "id": "ofensa",
+    "nome": "Houve ofensa ou humilhação",
+    "leis": [
+     "discriminacao-crime",
+     "discriminacao-pb"
+    ],
+    "entenda": "O que aconteceu não é culpa sua. Discriminar pessoa com deficiência é crime.",
+    "passos": [
+     "Vá para um lugar seguro e calmo. Se quiser, chame alguém de confiança.",
+     "Quando puder, anote tudo: dia, hora, lugar, o que disseram e quem viu.",
+     "Denuncie no Disque 100. Se quiser, registre também um boletim de ocorrência."
+    ],
+    "campos": [
+     [
+      "lugar",
+      "Onde foi",
+      ""
+     ],
+     [
+      "data",
+      "Data e hora",
+      "12/12/2026, 15h"
+     ],
+     [
+      "fato",
+      "O que aconteceu",
+      ""
+     ],
+     [
+      "testemunhas",
+      "Quem viu",
+      "ninguém"
+     ]
+    ],
+    "para": "Ministério Público da Paraíba",
+    "assunto": "Denúncia de discriminação contra pessoa autista",
+    "corpo": "Local: {lugar}. Data e hora: {data}.\n\nO que aconteceu: {fato}\n\nQuem viu: {testemunhas}.\n\nDiscriminar pessoa em razão da deficiência é crime (Lei 13.146/2015, art. 88). Na Paraíba, a Lei 14.017/2025 também prevê advertência e multa.\n\nPeço a apuração do caso e informação sobre o andamento.",
+    "contatos": [
+     "disque100",
+     "mppb-ouvidoria",
+     "dpe-neped"
+    ]
+   },
+   {
+    "id": "multa",
+    "nome": "O condomínio multou por barulho",
+    "leis": [
+     "condominio"
+    ],
+    "entenda": "Na Paraíba, é proibido punir em condomínio por perturbação do sossego que envolva criança autista. A família precisa apresentar o laudo ou documento oficial.",
+    "passos": [
+     "Envie o pedido abaixo com uma cópia do laudo ou da carteira.",
+     "Peça resposta por escrito.",
+     "Se a multa continuar, procure a Defensoria."
+    ],
+    "campos": [
+     [
+      "lugar",
+      "Nome do condomínio",
+      ""
+     ],
+     [
+      "data",
+      "Data da multa ou do aviso",
+      "12/12/2026"
+     ]
+    ],
+    "para": "Administração do condomínio {lugar}",
+    "assunto": "Cancelamento de multa por barulho de criança autista",
+    "corpo": "Em {data}, o condomínio aplicou multa ou advertência por barulho de uma criança autista.\n\nA Lei estadual 13.304/2024 proíbe qualquer sanção em condomínio por perturbação do sossego que envolva criança com diagnóstico de autismo. O documento que comprova o diagnóstico está em anexo.\n\nPeço o cancelamento da multa e a confirmação por escrito.",
+    "contatos": [
+     "dpe-neped"
+    ],
+    "porOutraPessoa": true
+   }
+  ]
+ },
+ {
+  "id": "orgao",
+  "nome": "Outro órgão público, como o Detran",
+  "icone": "building-2",
+  "guia": "direitos.html",
+  "itens": [
+   {
+    "id": "sem-motivo",
+    "nome": "Negaram um pedido ou disseram que nível 1 não vale",
+    "leis": [
+     "tea-e-deficiencia",
+     "decisao-escrita",
+     "laudo-pb"
+    ],
+    "entenda": "A lei não separa a pessoa autista por nível de suporte. Alguns benefícios têm regras próprias. Por isso, o primeiro passo é pedir o motivo por escrito.",
+    "passos": [
+     "Pergunte qual lei foi usada para negar.",
+     "Protocole o pedido abaixo e guarde o comprovante.",
+     "Leve a resposta à Defensoria Pública."
+    ],
+    "campos": [
+     [
+      "orgao",
+      "Nome do órgão",
+      ""
+     ],
+     [
+      "pedido",
+      "O que foi pedido",
+      ""
+     ],
+     [
+      "data",
+      "Data da negativa",
+      "12/12/2026"
+     ],
+     [
+      "motivo",
+      "O que disseram",
+      "que autismo nível 1 não dá direito"
+     ]
+    ],
+    "para": "{orgao}",
+    "assunto": "Pedido de revisão e de resposta com os motivos",
+    "corpo": "Em {data}, este órgão negou o seguinte pedido: {pedido}.\nMotivo informado: {motivo}.\n\nA pessoa autista é pessoa com deficiência para todos os efeitos legais. A lei não faz distinção por nível de suporte (Lei 12.764/2012, art. 1º, § 2º). Em agosto de 2026, o Supremo Tribunal Federal decidiu, nas ADIs 7.779 e 7.790, que a lei não podia excluir pessoas autistas de nível 1 de um benefício fiscal.\n\nPeço:\n\n1. A revisão da decisão.\n2. Se a resposta continuar sendo não, os motivos por escrito, com os fatos e o artigo da lei usado.\n3. A informação sobre como recorrer e qual é o prazo.",
+    "contatos": [
+     "dpe-neped",
+     "mppb-pcd",
+     "disque100"
+    ]
+   }
+  ]
+ }
+]
